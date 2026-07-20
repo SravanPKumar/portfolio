@@ -1,0 +1,314 @@
+/*=========================================
+            LARGE LAPTOPS
+=========================================*/
+
+@media (max-width:1400px){
+
+    .container{
+        width:min(1140px,92%);
+    }
+
+}
+
+/*=========================================
+            LAPTOPS
+=========================================*/
+
+@media (max-width:1200px){
+
+    .hero-content h1{
+        font-size:60px;
+    }
+
+    .section-title h2{
+        font-size:38px;
+    }
+
+    .about-container,
+    .resume-container{
+        gap:50px;
+    }
+
+}
+
+/*=========================================
+            TABLETS
+=========================================*/
+
+@media (max-width:991px){
+
+    .section{
+        padding:90px 0;
+    }
+
+    .hero{
+        text-align:center;
+        padding-top:130px;
+    }
+
+    .hero-container,
+    .about-container,
+    .skills-container,
+    .resume-container,
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .hero-buttons,
+    .hero-social,
+    .about-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-image{
+
+        margin-top:60px;
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .certificate-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+/*=========================================
+            MOBILE
+=========================================*/
+
+@media (max-width:768px){
+
+    .section{
+
+        padding:80px 0;
+
+    }
+
+    .section-title{
+
+        margin-bottom:50px;
+
+    }
+
+    .section-title h2{
+
+        font-size:32px;
+
+    }
+
+    .hero-content h1{
+
+        font-size:46px;
+
+    }
+
+    .hero-content p{
+
+        font-size:16px;
+
+    }
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .certificate-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+    .about-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .resume-features{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .skills-right{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/*=========================================
+            SMALL PHONES
+=========================================*/
+
+@media (max-width:576px){
+
+    .container{
+
+        width:92%;
+
+    }
+
+    .hero{
+
+        min-height:auto;
+
+    }
+
+    .hero-content h1{
+
+        font-size:36px;
+
+    }
+
+    .hero-content h3{
+
+        font-size:18px;
+
+    }
+
+    .hero-buttons{
+
+        flex-direction:column;
+
+    }
+
+    .btn{
+
+        width:100%;
+
+        justify-content:center;
+
+    }
+
+    .hero-social{
+
+        gap:12px;
+
+    }
+
+    .hero-social a{
+
+        width:48px;
+
+        height:48px;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .timeline-content{
+
+        padding:20px;
+
+    }
+
+    .contact-form{
+
+        padding:25px;
+
+    }
+
+    .footer-logo h2{
+
+        font-size:28px;
+
+    }
+
+}
+
+/*=========================================
+            VERY SMALL DEVICES
+=========================================*/
+
+@media (max-width:400px){
+
+    .hero-content h1{
+
+        font-size:30px;
+
+    }
+
+    .section-title h2{
+
+        font-size:28px;
+
+    }
+
+    .logo-box{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+    .theme-btn,
+    .menu-btn{
+
+        width:42px;
+
+        height:42px;
+
+    }
+
+    .project-content{
+
+        padding:20px;
+
+    }
+
+    .certificate-card{
+
+        padding:22px;
+
+    }
+
+    .contact-card{
+
+        padding:22px;
+
+    }
+
+}
+
+/*=========================================
+        LANDSCAPE PHONES
+=========================================*/
+
+@media (max-height:600px){
+
+    .hero{
+
+        min-height:auto;
+
+        padding:140px 0 80px;
+
+    }
+
+}

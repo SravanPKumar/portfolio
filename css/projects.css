@@ -1,0 +1,412 @@
+/*=========================================
+            PROJECT SECTION
+=========================================*/
+
+.projects{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.projects-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
+
+    gap:35px;
+
+}
+
+/*=========================================
+            PROJECT CARD
+=========================================*/
+
+.project-card{
+
+    overflow:hidden;
+
+    border-radius:24px;
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    transition:.4s ease;
+
+    box-shadow:var(--shadow);
+
+}
+
+.project-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:var(--primary);
+
+}
+
+/*=========================================
+            IMAGE
+=========================================*/
+
+.project-image{
+
+    position:relative;
+
+    overflow:hidden;
+
+    height:240px;
+
+}
+
+.project-image img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.project-card:hover .project-image img{
+
+    transform:scale(1.1);
+
+}
+
+/*=========================================
+        IMAGE OVERLAY
+=========================================*/
+
+.project-image::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+        transparent,
+        rgba(0,0,0,.55)
+    );
+
+    opacity:0;
+
+    transition:.4s;
+
+    z-index:1;
+
+}
+
+.project-card:hover .project-image::before{
+
+    opacity:1;
+
+}
+
+/*=========================================
+        CATEGORY BADGE
+=========================================*/
+
+.project-category{
+
+    position:absolute;
+
+    top:18px;
+
+    left:18px;
+
+    z-index:5;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:600;
+
+}
+
+/*=========================================
+        CONTENT
+=========================================*/
+
+.project-content{
+
+    padding:28px;
+
+}
+
+.project-content h3{
+
+    font-size:26px;
+
+    margin-bottom:15px;
+
+}
+
+.project-content p{
+
+    color:var(--text);
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+}
+
+/*=========================================
+        TECH STACK
+=========================================*/
+
+.tech-stack{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-bottom:28px;
+
+}
+
+.tech-stack span{
+
+    background:rgba(139,92,246,.12);
+
+    color:var(--primary);
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:14px;
+
+    font-weight:500;
+
+}
+
+/*=========================================
+        BUTTONS
+=========================================*/
+
+.project-links{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+.project-links a{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:8px;
+
+    font-weight:600;
+
+    color:var(--white);
+
+    transition:.3s;
+
+}
+
+.project-links a:hover{
+
+    color:var(--primary);
+
+}
+
+.project-links i{
+
+    font-size:20px;
+
+}
+
+/*=========================================
+        FEATURED PROJECT
+=========================================*/
+
+.project-card.featured{
+
+    grid-column:span 2;
+
+}
+
+.project-card.featured .project-image{
+
+    height:320px;
+
+}
+
+/*=========================================
+        FILTER BUTTONS
+=========================================*/
+
+.project-filter{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-bottom:50px;
+
+}
+
+.filter-btn{
+
+    padding:12px 26px;
+
+    border-radius:40px;
+
+    background:var(--card);
+
+    color:var(--text);
+
+    border:1px solid var(--border);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.filter-btn:hover,
+
+.filter-btn.active{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/*=========================================
+        PROJECT COUNT
+=========================================*/
+
+.project-footer{
+
+    text-align:center;
+
+    margin-top:60px;
+
+}
+
+.project-footer p{
+
+    color:var(--text);
+
+}
+
+.project-footer .btn{
+
+    margin-top:20px;
+
+}
+
+/*=========================================
+        DECORATION
+=========================================*/
+
+.projects::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    border-radius:50%;
+
+    background:rgba(139,92,246,.08);
+
+    filter:blur(120px);
+
+    right:-150px;
+
+    top:0;
+
+    z-index:-1;
+
+}
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+@media(max-width:992px){
+
+    .project-card.featured{
+
+        grid-column:span 1;
+
+    }
+
+}
+
+@media(max-width:768px){
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .project-links{
+
+        flex-direction:column;
+
+        align-items:flex-start;
+
+        gap:18px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .project-content{
+
+        padding:22px;
+
+    }
+
+    .project-content h3{
+
+        font-size:22px;
+
+    }
+
+    .project-image{
+
+        height:220px;
+
+    }
+
+}

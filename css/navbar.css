@@ -1,0 +1,432 @@
+/*=========================================
+            NAVBAR
+=========================================*/
+
+.header{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+    transition:.4s;
+
+}
+
+.header.scrolled{
+
+    background:rgba(11,17,32,.75);
+
+    backdrop-filter:blur(20px);
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+
+}
+
+body.light .header.scrolled{
+
+    background:rgba(255,255,255,.85);
+
+    border-bottom:1px solid #e5e7eb;
+
+}
+
+/*=========================================
+            NAVBAR
+=========================================*/
+
+.navbar{
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    height:80px;
+
+}
+
+/*=========================================
+            LOGO
+=========================================*/
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:14px;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+.logo-box{
+
+    width:48px;
+
+    height:48px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    border-radius:14px;
+
+    background:linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color:white;
+
+    box-shadow:0 10px 30px rgba(139,92,246,.35);
+
+}
+
+.logo-text{
+
+    color:var(--white);
+
+}
+
+/*=========================================
+            MENU
+=========================================*/
+
+.nav-links{
+
+    display:flex;
+
+    gap:38px;
+
+}
+
+.nav-links li{
+
+    position:relative;
+
+}
+
+.nav-links a{
+
+    color:var(--text);
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--primary);
+
+}
+
+.nav-links a.active{
+
+    color:var(--primary);
+
+}
+
+/* Animated underline */
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--primary);
+
+    transition:.35s;
+
+}
+
+.nav-links a:hover::after,
+
+.nav-links a.active::after{
+
+    width:100%;
+
+}
+
+/*=========================================
+        RIGHT SECTION
+=========================================*/
+
+.nav-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:16px;
+
+}
+
+/*=========================================
+        THEME BUTTON
+=========================================*/
+
+.theme-btn{
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:50%;
+
+    background:var(--card);
+
+    color:var(--primary);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    transition:.35s;
+
+    border:1px solid var(--border);
+
+}
+
+.theme-btn:hover{
+
+    transform:rotate(180deg);
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.theme-btn i{
+
+    font-size:22px;
+
+}
+
+/*=========================================
+        HAMBURGER
+=========================================*/
+
+.menu-btn{
+
+    display:none;
+
+    width:48px;
+
+    height:48px;
+
+    border-radius:12px;
+
+    background:var(--card);
+
+    color:var(--white);
+
+    border:1px solid var(--border);
+
+    transition:.3s;
+
+}
+
+.menu-btn:hover{
+
+    background:var(--primary);
+
+    color:white;
+
+}
+
+.menu-btn i{
+
+    font-size:26px;
+
+}
+
+/*=========================================
+        MOBILE MENU
+=========================================*/
+
+.mobile-menu{
+
+    position:fixed;
+
+    top:0;
+
+    right:-100%;
+
+    width:320px;
+
+    height:100vh;
+
+    background:var(--bg2);
+
+    backdrop-filter:blur(20px);
+
+    transition:.4s;
+
+    padding:90px 35px;
+
+    z-index:1000;
+
+    box-shadow:-15px 0 40px rgba(0,0,0,.35);
+
+}
+
+.mobile-menu.active{
+
+    right:0;
+
+}
+
+.mobile-menu ul{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:28px;
+
+}
+
+.mobile-menu a{
+
+    color:var(--text);
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+.mobile-menu a:hover{
+
+    color:var(--primary);
+
+    padding-left:10px;
+
+}
+
+.close-menu{
+
+    position:absolute;
+
+    top:25px;
+
+    right:25px;
+
+    width:45px;
+
+    height:45px;
+
+    border-radius:50%;
+
+    background:var(--primary);
+
+    color:white;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+}
+
+.close-menu i{
+
+    font-size:22px;
+
+}
+
+/*=========================================
+        STICKY ANIMATION
+=========================================*/
+
+.header{
+
+    animation:slideDown .5s ease;
+
+}
+
+@keyframes slideDown{
+
+    from{
+
+        transform:translateY(-100%);
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+@media(max-width:991px){
+
+    .nav-links{
+
+        display:none;
+
+    }
+
+    .menu-btn{
+
+        display:flex;
+
+        align-items:center;
+
+        justify-content:center;
+
+    }
+
+}
+
+@media(max-width:600px){
+
+    .logo-text{
+
+        display:none;
+
+    }
+
+    .mobile-menu{
+
+        width:100%;
+
+    }
+
+}

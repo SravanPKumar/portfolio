@@ -1,0 +1,317 @@
+/*=========================================
+            CERTIFICATES
+=========================================*/
+
+.certificates{
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.certificate-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+
+    gap:35px;
+
+}
+
+/*=========================================
+        CERTIFICATE CARD
+=========================================*/
+
+.certificate-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    padding:35px;
+
+    text-align:center;
+
+    border-radius:24px;
+
+    background:var(--card);
+
+    border:1px solid var(--border);
+
+    transition:.4s;
+
+    box-shadow:var(--shadow);
+
+}
+
+.certificate-card:hover{
+
+    transform:translateY(-12px);
+
+    border-color:var(--primary);
+
+}
+
+/*=========================================
+        TOP BORDER
+=========================================*/
+
+.certificate-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(
+        90deg,
+        var(--primary),
+        #60A5FA
+    );
+
+}
+
+/*=========================================
+        LOGO
+=========================================*/
+
+.certificate-card img{
+
+    width:90px;
+
+    height:90px;
+
+    object-fit:contain;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    transition:.35s;
+
+}
+
+.certificate-card:hover img{
+
+    transform:scale(1.1) rotate(5deg);
+
+}
+
+/*=========================================
+        CONTENT
+=========================================*/
+
+.certificate-card h3{
+
+    font-size:26px;
+
+    margin-bottom:10px;
+
+}
+
+.certificate-card p{
+
+    color:var(--text);
+
+    margin-bottom:25px;
+
+    line-height:1.7;
+
+}
+
+/*=========================================
+        BADGE
+=========================================*/
+
+.certificate-badge{
+
+    display:inline-block;
+
+    padding:8px 18px;
+
+    border-radius:50px;
+
+    background:rgba(139,92,246,.12);
+
+    color:var(--primary);
+
+    font-size:14px;
+
+    font-weight:600;
+
+    margin-bottom:25px;
+
+}
+
+/*=========================================
+        BUTTON
+=========================================*/
+
+.certificate-card a{
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    gap:10px;
+
+    padding:12px 28px;
+
+    border-radius:40px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    font-weight:600;
+
+    transition:.35s;
+
+}
+
+.certificate-card a:hover{
+
+    background:#6D28D9;
+
+    transform:translateY(-3px);
+
+}
+
+/*=========================================
+        HOVER GLOW
+=========================================*/
+
+.certificate-card::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:250px;
+
+    height:250px;
+
+    border-radius:50%;
+
+    background:rgba(139,92,246,.08);
+
+    filter:blur(90px);
+
+    right:-120px;
+
+    top:-120px;
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+.certificate-card:hover::after{
+
+    opacity:1;
+
+}
+
+/*=========================================
+        ICON LIST
+=========================================*/
+
+.certificate-info{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:18px;
+
+    margin-bottom:25px;
+
+}
+
+.certificate-info span{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:6px;
+
+    color:var(--text);
+
+    font-size:14px;
+
+}
+
+.certificate-info i{
+
+    color:var(--primary);
+
+}
+
+/*=========================================
+        DECORATION
+=========================================*/
+
+.certificates::before{
+
+    content:"";
+
+    position:absolute;
+
+    width:450px;
+
+    height:450px;
+
+    background:rgba(96,165,250,.08);
+
+    filter:blur(120px);
+
+    left:-180px;
+
+    bottom:-150px;
+
+    z-index:-1;
+
+}
+
+/*=========================================
+        RESPONSIVE
+=========================================*/
+
+@media(max-width:768px){
+
+    .certificate-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .certificate-card{
+
+        padding:28px;
+
+    }
+
+    .certificate-card h3{
+
+        font-size:22px;
+
+    }
+
+}
